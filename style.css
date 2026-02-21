@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  font-size: 16px;
+}
+body {
+  color: #fff;
+}
+
+section {
+  background: url(mosquejpg.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+}
+
+section .container {
+  width: 650px;
+  background: #6b9aac4e;
+  padding: 30px 25px;
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  border-radius: 15px;
+  border: 1px solid #d7d7d74e;
+  margin-right: 15%;
+  margin-left: 15%;
+  font-family: "Tajawal", sans-serif;
+}
+
+.top_sec {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.city {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  margin-left: 50px;
+}
+
+.city_Label {
+  font-size: 2.5rem;
+}
+
+#cities {
+  font-size: 1.2rem;
+  padding: 5px 20px;
+  border-radius: 5px;
+  background: #163d4be9;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  border-color: #d7d7d74e;
+  outline: none;
+}
+
+.calendar_date {
+  display: flex;
+  flex-direction: column;
+}
+.date_label {
+  font-size: 1.3rem;
+  color: #163d4be9;
+}
+
+#current_date,
+#current_hijri_date {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+#adhans_times div {
+  background: #163d4be9;
+  margin-block: 10px;
+  padding: 5px 30px 5px 30px;
+  border-radius: 5px;
+  border: 1px solid #fff;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 450px) {
+  section .container {
+    -webkit-backdrop-filter: blur(0px);
+    backdrop-filter: blur(px);
+  }
+}
+
+@media (max-width: 415px) {
+  :root {
+    font-size: 10px;
+  }
+
+  section .container {
+    width: 250px;
+    padding: 30px 20px;
+  }
+}
